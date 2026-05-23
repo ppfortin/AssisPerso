@@ -2,6 +2,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "assisperso-google-tasks-mcp",
   "main": "src/index.ts",
+  "account_id": "7c5392bffe2e76fe503c0d8667967a00",
   "compatibility_date": "2025-05-01",
   "compatibility_flags": ["nodejs_compat"],
   "observability": {
