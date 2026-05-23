@@ -1,0 +1,25 @@
+{
+  "name": "assisperso-google-tasks-mcp",
+  "version": "1.0.0",
+  "description": "Serveur MCP distant pour Google Tasks (connecteur Claude, mobile + ordi)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "cf-typegen": "wrangler types"
+  },
+  "dependencies": {
+    "@cloudflare/workers-oauth-provider": "^0.7.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "agents": "^0.13.2",
+    "hono": "^4.12.22",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250101.0",
+    "typescript": "^5.7.0",
+    "wrangler": "^4.94.0"
+  }
+}
